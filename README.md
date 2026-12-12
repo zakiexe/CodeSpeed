@@ -25,7 +25,7 @@ A **Customizable and Dynamic Typing Test for Programmers** designed to improve c
 
 ### Frontend
 
-* HTML, CSS, JavaScript *(or React if applicable)*
+* HTML, CSS, JavaScript, React
 
 ### Backend
 
